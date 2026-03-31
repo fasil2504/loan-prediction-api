@@ -19,7 +19,6 @@ logs/
 *.sqlite3
 
 # ML models
-*.pkl
 *.joblib
 *.h5
 *.pt
