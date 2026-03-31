@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+venv/
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# DB
+*.db
+*.sqlite3
+
+# ML models
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
